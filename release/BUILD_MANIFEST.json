@@ -1,0 +1,14 @@
+{
+  "product": "YOHADOS OS",
+  "version": "1.0.0-dev",
+  "release_classification": "DEVELOPMENT_PRE_RELEASE (Section 28 full hardware gates pending)",
+  "architecture": "x86_64",
+  "boot_mode": "UEFI (GRUB x86_64-efi BOOTX64.EFI)",
+  "lfs_foundation_spec": "13.1-systemd",
+  "kernel_version_packaged": "7.3.9-arch1-1",
+  "iso_filename": "YOHADOS-OS-1.0.0-x86_64.iso",
+  "iso_size_bytes": 68349952,
+  "iso_sha256": "d57ec0aed7ec27f084edf095d379c2af9d29c472889e9ee20d64a5b9ddc5f96d",
+  "repository_signing_key_id": "ypm-ed25519-7e6e23faa7642a0b",
+  "built_at_utc": "2026-12-23T14:30:22Z"
+}

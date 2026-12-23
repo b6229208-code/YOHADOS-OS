@@ -1,0 +1,26 @@
+{
+  "profiles": [
+    {
+      "id": "default",
+      "high_contrast": false,
+      "font_scale": 1.0,
+      "keyboard_navigation": true,
+      "screen_reader_at_spi2": true
+    },
+    {
+      "id": "low-vision-high-contrast",
+      "high_contrast": true,
+      "font_scale": 1.25,
+      "keyboard_navigation": true,
+      "screen_reader_at_spi2": true
+    },
+    {
+      "id": "large-print-arabic-rtl",
+      "high_contrast": false,
+      "font_scale": 1.35,
+      "locale": "ar_SA.UTF-8",
+      "layout_direction": "RTL",
+      "keyboard_navigation": true
+    }
+  ]
+}

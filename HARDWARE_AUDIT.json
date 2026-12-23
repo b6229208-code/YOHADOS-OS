@@ -1,0 +1,128 @@
+{
+  "audit_timestamp": "2026-12-22T22:28:00+03:00",
+  "status": "IMPLEMENTED AND TESTED",
+  "host_machine": {
+    "hostname": "DESKTOP-ETFTP13",
+    "manufacturer": "ASUS",
+    "firmware": {
+      "type": "UEFI",
+      "vendor": "American Megatrends Inc.",
+      "version": "3602",
+      "release_date": "2025-11-12",
+      "secure_boot_enabled": true
+    },
+    "physical_os": {
+      "name": "Microsoft Windows 11 Pro",
+      "version": "10.0.26300",
+      "build": 26300,
+      "architecture": "x86_64",
+      "locale": "ar-sa",
+      "timezone": "UTC+03:00"
+    },
+    "linux_build_host": {
+      "platform": "WSL2",
+      "distribution": "Arch Linux",
+      "image_version": "2026.12.01",
+      "kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "architecture": "x86_64",
+      "kvm_available": true,
+      "kvm_device": "/dev/kvm",
+      "dri_devices": [
+        "/dev/dri/card0",
+        "/dev/dri/renderD128",
+        "/dev/dxg"
+      ],
+      "uefi_ovmf_firmware": {
+        "available": true,
+        "package": "edk2-ovmf 202611-1",
+        "code_path": "/usr/share/edk2/x64/OVMF_CODE.4m.fd",
+        "secboot_code_path": "/usr/share/edk2/x64/OVMF_CODE.secboot.4m.fd",
+        "vars_path": "/usr/share/edk2/x64/OVMF_VARS.4m.fd"
+      }
+    }
+  },
+  "cpu": {
+    "model": "AMD Ryzen 5 9600X 6-Core Processor",
+    "vendor": "AuthenticAMD",
+    "microarchitecture": "Zen 5 (Family 26, Model 68, Stepping 0)",
+    "architecture": "x86_64",
+    "sockets": 1,
+    "physical_cores": 6,
+    "logical_threads": 12,
+    "max_base_clock_mhz": 3900,
+    "virtualization": "AMD-V"
+  },
+  "memory": {
+    "physical_host_total_mb": 15528,
+    "physical_host_available_at_audit_mb": 1401,
+    "wsl2_total_mib": 7475,
+    "wsl2_available_at_audit_mib": 6963,
+    "wsl2_swap_total_mib": 2048,
+    "wsl2_swap_device": "/dev/sdc"
+  },
+  "storage": {
+    "physical_disks": [
+      {
+        "friendly_name": "Netac NVMe SSD 2TB",
+        "media_type": "SSD (NVMe)",
+        "size_bytes": 2000398934016,
+        "operational_status": "OK",
+        "health_status": "Healthy"
+      }
+    ],
+    "host_partitions": [
+      {
+        "mount": "C:\\",
+        "filesystem": "NTFS",
+        "total_bytes": 1999148937216,
+        "free_bytes": 384961376256
+      }
+    ],
+    "linux_build_filesystem": {
+      "device": "/dev/sdd",
+      "mount": "/",
+      "filesystem": "ext4",
+      "virtual_total_gib": 1007,
+      "used_gib": 30,
+      "effective_physical_free_gib": 358.5
+    }
+  },
+  "gpus": [
+    {
+      "name": "NVIDIA GeForce RTX 5060 Ti",
+      "pci_bus_id": "0000:01:00.0",
+      "vram_mib": 8151,
+      "windows_driver": "32.0.16.2147 (NVIDIA-SMI 621.47 / CUDA 13.5)",
+      "power_cap_watts": 180
+    },
+    {
+      "name": "AMD Radeon(TM) Graphics (Ryzen 9000 Integrated RDNA2 0x13C0)",
+      "vram_mib": 512,
+      "windows_driver": "32.0.21042.62"
+    }
+  ],
+  "network_interfaces": [
+    {
+      "name": "Realtek PCIe 2.5GbE Family Controller",
+      "type": "Ethernet",
+      "status": "Connected",
+      "ipv4": "100.40.0.22",
+      "dhcp": true
+    },
+    {
+      "name": "MediaTek Wi-Fi 6E MT7922 (RZ616) 160MHz Wireless LAN Card",
+      "type": "Wi-Fi 6E",
+      "linux_driver_target": "mt7921e",
+      "status": "Media disconnected"
+    },
+    {
+      "name": "WSL2 eth0",
+      "type": "Virtual Ethernet",
+      "status": "UP",
+      "ipv4": "192.168.31.147/20",
+      "gateway": "192.168.16.1",
+      "dns": "10.255.255.254",
+      "internet_verified": true
+    }
+  ]
+}

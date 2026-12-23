@@ -1,0 +1,17 @@
+[package]
+name = "ypm-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hex.workspace = true
+tar.workspace = true
+flate2.workspace = true
+ypm-signatures = { path = "../signatures" }
+
+[dev-dependencies]
+tempfile.workspace = true

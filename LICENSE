@@ -1,0 +1,33 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2026 YOHADOS OS Project Contributors
+
+This distribution and its original YOHADOS first-party components (YOHADOS Desktop Shell,
+YOHADOS Package Manager [YPM], YOHADOS Software Center, YOHADOS System Utilities,
+YOHADOS Graphical Installer, YOHADOS Local AI Subsystem, and YOHADOS Build Infrastructure)
+are licensed under the GNU General Public License v3.0 (GPL-3.0-or-later), except where an
+individual component directory explicitly declares a permissive Apache-2.0 / MIT dual license.
+
+THIRD-PARTY UPSTREAM ATTRIBUTION & LICENSE NOTICE
+=================================================
+YOHADOS OS integrates unmodified and configured upstream open-source software created by
+their respective authors and communities. YOHADOS OS makes ZERO claim of ownership over
+third-party software. All upstream components remain governed by their original licenses:
+
+- Linux Kernel: GPL-2.0-only WITH Linux-syscall-note (Linus Torvalds and Linux Kernel Contributors)
+- Linux From Scratch (LFS) & Beyond Linux From Scratch (BLFS) Build Instructions:
+  Creative Commons Attribution-NonCommercial-ShareAlike 2.0 & MIT (Gerard Beekmans & LFS/BLFS Editors)
+- GNU Toolchain & Userland (GCC, Glibc, Binutils, Coreutils, Bash, GRUB):
+  GPL-3.0-or-later / LGPL-2.1-or-later (Free Software Foundation)
+- systemd & udev: LGPL-2.1-or-later (systemd Project Contributors)
+- Wayland & Wayland-Protocols: MIT License (Wayland Project Contributors)
+- Mesa 3D Graphics Library (OpenGL, Vulkan, RADV, Gallium3D): MIT / Khronos Licenses
+- Qt 6 & QML Framework: LGPL-3.0-only OR GPL-3.0-only (The Qt Company Ltd. and Contributors)
+- PipeWire & WirePlumber: MIT License
+- NetworkManager: GPL-2.0-or-later
+- Cryptsetup / LUKS2: GPL-2.0-or-later WITH OpenSSL exception
+- Rust Standard Library & Crates (serde, clap, ed25519-dalek, sha2, tar, zstd): Apache-2.0 / MIT
+
+Full GPL-3.0 license text is available at https://www.gnu.org/licenses/gpl-3.0.txt
+and packaged inside every YOHADOS OS installation at /usr/share/licenses/yohados/GPL-3.0.txt.

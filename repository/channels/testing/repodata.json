@@ -1,0 +1,38 @@
+{
+  "repo_name": "yohados-testing",
+  "channel": "testing",
+  "architecture": "x86_64",
+  "serial": 1,
+  "generated_at_epoch": 1797969167,
+  "expires_at_epoch": 1813521167,
+  "packages": [
+    {
+      "metadata": {
+        "name": "yohados-multimedia-profile",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "testing",
+        "category": "multimedia",
+        "summary": "YOHADOS PipeWire + WirePlumber Low-Latency Audio & Wayland Media Integration",
+        "description": "Configures ALSA -> PipeWire -> WirePlumber audio routing, Bluetooth A2DP codecs, and hardware-accelerated Wayland video environment settings.",
+        "license": "MIT",
+        "installed_size": 551,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "audio-profile"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-multimedia-profile-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "089e0f140765a7435aa45466c451f4c99b85f2153eacdd2a1720bc8bc01e9974",
+      "archive_size": 938,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    }
+  ]
+}

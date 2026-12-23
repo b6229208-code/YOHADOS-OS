@@ -1,0 +1,15 @@
+[Unit]
+Description=YOHADOS OS Signed Repository Metadata Refresh & Update Check
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/ypm sync
+ExecStartPost=/usr/bin/ypm upgrade --dry-run
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes

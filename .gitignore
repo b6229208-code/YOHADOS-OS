@@ -1,0 +1,36 @@
+# Build outputs & large binary artifacts (checksums & manifests ARE tracked)
+*.iso
+*.img
+*.qcow2
+*.raw
+*.vmdk
+*.tar.xz
+*.tar.gz
+*.tar.zst
+*.ypm
+
+# Keep repository structure intact
+!build/sources/.gitkeep
+!artifacts/.gitkeep
+!release/.gitkeep
+
+# Private keys & secrets — NEVER COMMIT
+*.key
+*.pem
+*.priv
+*.secret
+repository/signing/private/
+security/keys/private/
+.env
+.env.*
+
+# Rust / CMake / Python build caches
+target/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/cache/*
+build/logs/*.raw.log

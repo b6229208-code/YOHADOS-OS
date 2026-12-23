@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>SoftwareCenterMain.qml</file>
+    </qresource>
+</RCC>

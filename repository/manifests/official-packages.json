@@ -1,0 +1,193 @@
+{
+  "distribution": "YOHADOS OS",
+  "release": "1.0.0",
+  "architecture": "x86_64",
+  "channels": [
+    "stable",
+    "testing",
+    "development",
+    "security-updates",
+    "optional"
+  ],
+  "packages": [
+    {
+      "name": "yohados-base",
+      "version": "1.0.0-1",
+      "channel": "stable",
+      "category": "system-administration",
+      "summary": "YOHADOS OS Core Filesystem Hierarchy, OS Release & Systemd Preset Configuration",
+      "description": "Provides /etc/os-release, /etc/lsb-release, default systemd presets, sysctl hardening defaults, and YOHADOS base directories.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [],
+      "conflicts": [],
+      "provides": ["base-system"]
+    },
+    {
+      "name": "ypm",
+      "version": "1.0.0-1",
+      "channel": "stable",
+      "category": "system-administration",
+      "summary": "YOHADOS Package Manager (Rust CLI & Ed25519 Transactional Engine)",
+      "description": "Official YOHADOS package manager supporting Ed25519 repository and package signature verification, version-constrained dependency resolution, rollback snapshots, and offline installation.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["package-manager"]
+    },
+    {
+      "name": "yohados-desktop-shell",
+      "version": "1.0.0-1",
+      "channel": "stable",
+      "category": "daily-use",
+      "summary": "YOHADOS Wayland Desktop Shell, Panel, Launcher, Quick Settings & Lock Screen (Qt 6 / QML)",
+      "description": "Original Qt 6 / QML Wayland desktop environment featuring panel/taskbar, searchable application launcher, workspaces, notifications, quick settings, lock screen, power menu, and English/Arabic RTL layout switching.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["yohados-desktop"]
+    },
+    {
+      "name": "yohados-software-center",
+      "version": "1.0.0-1",
+      "channel": "stable",
+      "category": "daily-use",
+      "summary": "YOHADOS Graphical Software Center for Signed YPM Repositories",
+      "description": "Browse, search, verify cryptographic signature status, install, update, and remove YOHADOS packages across enabled channels without synthetic ratings or telemetry.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "ypm", "constraint": ">=1.0.0" },
+        { "name": "yohados-desktop-shell", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["software-center"]
+    },
+    {
+      "name": "yohados-system-utilities",
+      "version": "1.0.0-1",
+      "channel": "stable",
+      "category": "system-administration",
+      "summary": "YOHADOS Suite of 13 System Utilities (Monitor, Settings, Terminal, Files, Network, Storage, Security, Logs)",
+      "description": "Integrated Qt 6 / QML and CLI system utilities querying real Linux kernel /proc, /sys, statvfs, systemd journal, nftables, and NetworkManager interfaces honestly.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" },
+        { "name": "ypm", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": [
+        "yohados-monitor",
+        "yohados-settings",
+        "yohados-terminal",
+        "yohados-files",
+        "yohados-network",
+        "yohados-storage",
+        "yohados-updater",
+        "yohados-backup",
+        "yohados-security-center",
+        "yohados-logs"
+      ]
+    },
+    {
+      "name": "yohados-installer",
+      "version": "1.0.0-1",
+      "channel": "stable",
+      "category": "system-administration",
+      "summary": "YOHADOS 18-Step Graphical & Unattended OS Installer (UEFI/GPT, Btrfs, ext4, LUKS2)",
+      "description": "Complete 18-step graphical Qt 6 / QML installer and storage backend supporting UEFI/GPT, Btrfs subvolumes, ext4, optional LUKS2 encryption, and explicit destructive-disk confirmation guards.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["os-installer"]
+    },
+    {
+      "name": "yohados-security-baseline",
+      "version": "1.0.1-1",
+      "channel": "security-updates",
+      "category": "system-administration",
+      "summary": "YOHADOS Defense-in-Depth Hardening Profile (nftables, sysctl, AppArmor, systemd sandboxing)",
+      "description": "Security update package providing default-deny inbound nftables ruleset, kernel hardening sysctl configuration, polkit rules, and AppArmor service profiles.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["yohados-firewall-policy"]
+    },
+    {
+      "name": "yohados-dev-meta",
+      "version": "1.0.0-1",
+      "channel": "stable",
+      "category": "development",
+      "summary": "YOHADOS Developer Toolchain Environment Profile (GCC, CMake, Ninja, Git, Python, Rust)",
+      "description": "Configures standard compiler flags, pkg-config paths, gdbinit safety settings, and BLFS 13.1-systemd development workflow helpers.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["yohados-sdk"]
+    },
+    {
+      "name": "yohados-multimedia-profile",
+      "version": "1.0.0-1",
+      "channel": "testing",
+      "category": "multimedia",
+      "summary": "YOHADOS PipeWire + WirePlumber Low-Latency Audio & Wayland Media Integration",
+      "description": "Configures ALSA -> PipeWire -> WirePlumber audio routing, Bluetooth A2DP codecs, and hardware-accelerated Wayland video environment settings.",
+      "license": "MIT",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["audio-profile"]
+    },
+    {
+      "name": "yohados-compositor-next",
+      "version": "1.1.0-1",
+      "channel": "development",
+      "category": "daily-use",
+      "summary": "YOHADOS Experimental Multi-Output HDR & Screencopy Wayland Session Profile",
+      "description": "Development channel compositor configuration profile for testing multi-monitor fractional scaling and wlr-screencopy pipelines.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-desktop-shell", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": []
+    },
+    {
+      "name": "yohados-ai",
+      "version": "1.0.0-1",
+      "channel": "optional",
+      "category": "daily-use",
+      "summary": "Optional Local AI Subsystem & Offline YOHADOS Documentation Assistant",
+      "description": "Strictly optional local AI assistant supporting offline BM25 system documentation search and localhost inference (Ollama / llama.cpp) with explicit human permission gates. Zero automatic external connections.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["local-ai-assistant"]
+    },
+    {
+      "name": "yohados-sec-defensive-kit",
+      "version": "1.0.0-1",
+      "channel": "optional",
+      "category": "cybersecurity-defensive",
+      "summary": "Optional Defensive Host Auditing, Permission Scanner & Network Diagnostic Toolkit",
+      "description": "WARNING: Authorized administrative & defensive security auditing toolkit only. Includes local SUID/world-writable permission auditor, listening-socket inspector, and firewall verifier. Never use network diagnostic utilities against external systems without explicit written authorization.",
+      "license": "GPL-3.0-or-later",
+      "dependencies": [
+        { "name": "yohados-base", "constraint": ">=1.0.0" }
+      ],
+      "conflicts": [],
+      "provides": ["security-audit-tools"]
+    }
+  ]
+}

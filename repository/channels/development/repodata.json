@@ -1,0 +1,36 @@
+{
+  "repo_name": "yohados-development",
+  "channel": "development",
+  "architecture": "x86_64",
+  "serial": 1,
+  "generated_at_epoch": 1797969167,
+  "expires_at_epoch": 1813521167,
+  "packages": [
+    {
+      "metadata": {
+        "name": "yohados-compositor-next",
+        "version": "1.1.0-1",
+        "architecture": "x86_64",
+        "channel": "development",
+        "category": "daily-use",
+        "summary": "YOHADOS Experimental Multi-Output HDR & Screencopy Wayland Session Profile",
+        "description": "Development channel compositor configuration profile for testing multi-monitor fractional scaling and wlr-screencopy pipelines.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 534,
+        "dependencies": [
+          {
+            "name": "yohados-desktop-shell",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-compositor-next-1.1.0-1-x86_64.ypm",
+      "archive_sha256": "bd05b54de71aa76cd68604c39683b0ddd27804b51d824627abe23b353015d052",
+      "archive_size": 933,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    }
+  ]
+}

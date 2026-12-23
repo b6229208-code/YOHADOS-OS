@@ -1,0 +1,8 @@
+# YOHADOS OS — Reference /etc/fstab Template (UEFI + GPT + Btrfs Subvolumes)
+# Replace <ESP-UUID> and <ROOT-UUID> with actual `blkid` UUIDs during bare-metal installation.
+
+UUID=<ROOT-UUID>  /            btrfs  rw,noatime,compress=zstd:3,ssd,space_cache=v2,subvol=@          0 0
+UUID=<ROOT-UUID>  /home        btrfs  rw,noatime,compress=zstd:3,ssd,space_cache=v2,subvol=@home      0 0
+UUID=<ROOT-UUID>  /.snapshots  btrfs  rw,noatime,compress=zstd:3,ssd,space_cache=v2,subvol=@snapshots 0 0
+UUID=<ESP-UUID>   /boot/efi    vfat   rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=ascii  0 2
+tmpfs             /tmp         tmpfs  defaults,nosuid,nodev                                           0 0

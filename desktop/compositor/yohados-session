@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# YOHADOS Desktop Wayland Session Launcher
+# Launches a mature wlroots/Wayland compositor core (labwc or weston fallback)
+# and starts the Qt 6 / QML YOHADOS Desktop Shell (`yohados-shell`).
+set -euo pipefail
+
+export XDG_SESSION_TYPE=wayland
+export XDG_CURRENT_DESKTOP=YOHADOS
+export QT_QPA_PLATFORM=wayland
+export MOZ_ENABLE_WAYLAND=1
+
+if command -v dbus-run-session >/dev/null 2>&1 && [[ -z "${DBUS_SESSION_BUS_ADDRESS:-}" ]]; then
+    exec dbus-run-session -- "$0" "$@"
+fi
+
+if command -v pipewire >/dev/null 2>&1; then
+    pipewire &
+    command -v wireplumber >/dev/null 2>&1 && wireplumber &
+fi
+
+if command -v labwc >/dev/null 2>&1; then
+    exec labwc -C /etc/yohados/compositor -s /usr/bin/yohados-shell
+elif command -v weston >/dev/null 2>&1; then
+    weston &
+    COMP_PID=$!
+    sleep 1
+    /usr/bin/yohados-shell
+    kill "${COMP_PID}" 2>/dev/null || true
+else
+    echo "ERROR: No Wayland compositor binary (labwc/weston) installed." >&2
+    exit 1
+fi

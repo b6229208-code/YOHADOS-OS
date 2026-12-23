@@ -1,0 +1,47 @@
+{
+  "lfs_release": "13.1-systemd",
+  "blfs_release": "13.1-systemd",
+  "release_date": "2026-09-01",
+  "official_lfs_url": "https://www.linuxfromscratch.org/lfs/view/13.1-systemd/",
+  "official_blfs_url": "https://www.linuxfromscratch.org/blfs/view/13.1-systemd/",
+  "compatibility_lock": "STRICT — Never mix LFS 13.1-systemd with any non-13.1-systemd BLFS recipes",
+  "target_triplets": {
+    "x86_64": "x86_64-yohados-linux-gnu",
+    "arm64": "aarch64-yohados-linux-gnu"
+  },
+  "core_lfs_packages": [
+    { "stage": "ch5-cross-toolchain", "name": "binutils", "version": "2.47", "pass": 1, "upstream": "https://ftp.gnu.org/gnu/binutils/binutils-2.47.tar.xz", "license": "GPL-3.0-or-later" },
+    { "stage": "ch5-cross-toolchain", "name": "gcc", "version": "16.2.0", "pass": 1, "upstream": "https://ftp.gnu.org/gnu/gcc/gcc-16.2.0/gcc-16.2.0.tar.xz", "license": "GPL-3.0-or-later WITH GCC-exception-3.1" },
+    { "stage": "ch5-cross-toolchain", "name": "linux-api-headers", "version": "7.1.8", "upstream": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.1.8.tar.xz", "license": "GPL-2.0-only WITH Linux-syscall-note" },
+    { "stage": "ch5-cross-toolchain", "name": "glibc", "version": "2.44", "upstream": "https://ftp.gnu.org/gnu/glibc/glibc-2.44.tar.xz", "license": "LGPL-2.1-or-later" },
+    { "stage": "ch6-temp-tools", "name": "m4", "version": "1.4.21", "upstream": "https://ftp.gnu.org/gnu/m4/m4-1.4.21.tar.xz", "license": "GPL-3.0-or-later" },
+    { "stage": "ch6-temp-tools", "name": "ncurses", "version": "6.5", "upstream": "https://invisible-mirror.net/archives/ncurses/ncurses-6.5.tar.gz", "license": "MIT" },
+    { "stage": "ch6-temp-tools", "name": "bash", "version": "5.3", "upstream": "https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz", "license": "GPL-3.0-or-later" },
+    { "stage": "ch6-temp-tools", "name": "coreutils", "version": "9.11", "patches": ["coreutils-9.11-i18n-1.patch"], "upstream": "https://ftp.gnu.org/gnu/coreutils/coreutils-9.11.tar.xz", "license": "GPL-3.0-or-later" },
+    { "stage": "ch6-temp-tools", "name": "tar", "version": "1.35", "patches": ["tar-1.35-acl_fix-1.patch"], "upstream": "https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz", "license": "GPL-3.0-or-later" },
+    { "stage": "ch6-temp-tools", "name": "xz", "version": "5.8.3", "upstream": "https://github.com/tukaani-project/xz/releases/download/v5.8.3/xz-5.8.3.tar.xz", "license": "0BSD" },
+    { "stage": "ch8-final-system", "name": "zstd", "version": "1.5.7", "upstream": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz", "license": "BSD-3-Clause" },
+    { "stage": "ch8-final-system", "name": "openssl", "version": "4.0.1", "upstream": "https://github.com/openssl/openssl/releases/download/openssl-4.0.1/openssl-4.0.1.tar.gz", "license": "Apache-2.0" },
+    { "stage": "ch8-final-system", "name": "python", "version": "3.14.7", "patches": ["Python-3.14.7-openssl_4-1.patch"], "upstream": "https://www.python.org/ftp/python/3.14.7/Python-3.14.7.tar.xz", "license": "PSF-2.0" },
+    { "stage": "ch8-final-system", "name": "systemd", "version": "261.2", "upstream": "https://github.com/systemd/systemd/archive/v261.2/systemd-261.2.tar.gz", "license": "LGPL-2.1-or-later" },
+    { "stage": "ch8-final-system", "name": "grub", "version": "2.14", "upstream": "https://ftp.gnu.org/gnu/grub/grub-2.14.tar.xz", "license": "GPL-3.0-or-later" },
+    { "stage": "ch10-bootable", "name": "linux-lts", "version": "7.3.10", "upstream": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz", "license": "GPL-2.0-only" }
+  ],
+  "core_blfs_packages": [
+    { "layer": "security-pam", "name": "linux-pam", "version": "1.7.1", "notes": "Rebuild systemd-logind after Linux-PAM per BLFS 13.1-systemd" },
+    { "layer": "security-lsm", "name": "apparmor", "version": "4.1.2", "notes": "MAC enforcement paired with systemd unit sandboxing" },
+    { "layer": "security-firewall", "name": "nftables", "version": "1.1.7", "notes": "Default-deny inbound desktop firewall" },
+    { "layer": "storage", "name": "btrfs-progs", "version": "6.14", "notes": "Subvolumes @, @home, @snapshots and rollback support" },
+    { "layer": "storage", "name": "cryptsetup", "version": "2.8.9", "notes": "LUKS2 full-disk encryption" },
+    { "layer": "graphics", "name": "wayland", "version": "1.26.0", "notes": "Core Wayland display protocol" },
+    { "layer": "graphics", "name": "wayland-protocols", "version": "1.49", "notes": "xdg-shell, layer-shell, session-lock" },
+    { "layer": "graphics", "name": "mesa", "version": "26.1.7", "notes": "DRM/KMS, EGL Wayland, Gallium3D, OpenGL 4.6, Vulkan 1.4, RADV, VirtIO-GPU" },
+    { "layer": "compositor", "name": "labwc-wlroots", "version": "0.8.4", "notes": "MIT-licensed wlroots Wayland compositor core hosting YOHADOS Qt6/QML Shell" },
+    { "layer": "audio", "name": "pipewire", "version": "1.6.8", "notes": "Unified low-latency audio/video graph" },
+    { "layer": "audio", "name": "wireplumber", "version": "0.5.11", "notes": "PipeWire session & policy manager" },
+    { "layer": "networking", "name": "networkmanager", "version": "1.54.0", "notes": "Authoritative wired/Wi-Fi desktop networking; systemd-networkd disabled on desktop" },
+    { "layer": "networking", "name": "wpa_supplicant", "version": "2.11", "notes": "WPA2 / WPA3-SAE authentication backend" },
+    { "layer": "networking", "name": "bluez", "version": "5.82", "notes": "Bluetooth discovery, pairing, and PipeWire A2DP audio" },
+    { "layer": "ui-toolkit", "name": "qt6", "version": "6.11.2", "notes": "QtBase, QtDeclarative (QML), QtWayland, QtSvg, QtShaderTools" }
+  ]
+}

@@ -1,0 +1,21 @@
+[package]
+name = "ypm-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ypm"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ypm-core = { path = "../core" }
+ypm-signatures = { path = "../signatures" }
+ypm-resolver = { path = "../resolver" }
+ypm-repository = { path = "../repository" }
+
+[dev-dependencies]
+tempfile.workspace = true

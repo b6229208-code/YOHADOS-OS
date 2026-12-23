@@ -1,0 +1,38 @@
+{
+  "repo_name": "yohados-security-updates",
+  "channel": "security-updates",
+  "architecture": "x86_64",
+  "serial": 1,
+  "generated_at_epoch": 1797969167,
+  "expires_at_epoch": 1813521167,
+  "packages": [
+    {
+      "metadata": {
+        "name": "yohados-security-baseline",
+        "version": "1.0.1-1",
+        "architecture": "x86_64",
+        "channel": "security-updates",
+        "category": "system-administration",
+        "summary": "YOHADOS Defense-in-Depth Hardening Profile (nftables, sysctl, AppArmor, systemd sandboxing)",
+        "description": "Security update package providing default-deny inbound nftables ruleset, kernel hardening sysctl configuration, polkit rules, and AppArmor service profiles.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 1900,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "yohados-firewall-policy"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-security-baseline-1.0.1-1-x86_64.ypm",
+      "archive_sha256": "97ec2287ce8259043e6462e9db4929d307287d4e3ce54c5e22dc9e15e19ccd51",
+      "archive_size": 1811,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    }
+  ]
+}

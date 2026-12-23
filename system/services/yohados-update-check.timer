@@ -1,0 +1,11 @@
+[Unit]
+Description=Periodic YOHADOS Signed Security Update Check Timer
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=6h
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

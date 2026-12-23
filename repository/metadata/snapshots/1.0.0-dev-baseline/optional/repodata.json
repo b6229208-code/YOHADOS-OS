@@ -1,0 +1,66 @@
+{
+  "repo_name": "yohados-optional",
+  "channel": "optional",
+  "architecture": "x86_64",
+  "serial": 1,
+  "generated_at_epoch": 1797969167,
+  "expires_at_epoch": 1813521167,
+  "packages": [
+    {
+      "metadata": {
+        "name": "yohados-ai",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "optional",
+        "category": "daily-use",
+        "summary": "Optional Local AI Subsystem & Offline YOHADOS Documentation Assistant",
+        "description": "Strictly optional local AI assistant supporting offline BM25 system documentation search and localhost inference (Ollama / llama.cpp) with explicit human permission gates. Zero automatic external connections.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 6486,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "local-ai-assistant"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-ai-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "3424e196e92777d76896c9bc5e38831dbedaa159f735865e9c9dca43a2b0df7d",
+      "archive_size": 3534,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    },
+    {
+      "metadata": {
+        "name": "yohados-sec-defensive-kit",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "optional",
+        "category": "cybersecurity-defensive",
+        "summary": "Optional Defensive Host Auditing, Permission Scanner & Network Diagnostic Toolkit",
+        "description": "WARNING: Authorized administrative & defensive security auditing toolkit only. Includes local SUID/world-writable permission auditor, listening-socket inspector, and firewall verifier. Never use network diagnostic utilities against external systems without explicit written authorization.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 2658,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "security-audit-tools"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-sec-defensive-kit-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "6dd9643d061fe1dc749e330f48093c441fed6d71e7f51ab337103acac9234085",
+      "archive_size": 2027,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    }
+  ]
+}

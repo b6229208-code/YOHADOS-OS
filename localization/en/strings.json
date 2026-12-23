@@ -1,0 +1,34 @@
+{
+  "locale": "en_US.UTF-8",
+  "direction": "LTR",
+  "desktop": {
+    "launcher": "Applications",
+    "search_placeholder": "Search installed applications...",
+    "workspaces": "Workspaces",
+    "quick_settings": "Quick Settings",
+    "notifications": "Notifications",
+    "lock": "Lock Screen",
+    "logout": "Log Out",
+    "reboot": "Reboot",
+    "poweroff": "Power Off",
+    "high_contrast": "High Contrast",
+    "font_scale": "Text Size",
+    "language_toggle": "العربية (RTL)"
+  },
+  "software_center": {
+    "title": "YOHADOS Software Center",
+    "sync": "Sync Signed Repositories",
+    "install": "Install",
+    "remove": "Remove",
+    "upgrade_all": "Upgrade All",
+    "verified_sig": "Ed25519 Signature Verified",
+    "sec_warning": "WARNING: Authorized defensive and administrative use only. Never target external networks without explicit permission."
+  },
+  "installer": {
+    "title": "YOHADOS OS 1.0 Graphical Installer",
+    "confirm_warning": "DESTRUCTIVE OPERATION: Confirm exact target disk before formatting.",
+    "next": "Next",
+    "back": "Back",
+    "install_now": "Confirm & Install YOHADOS OS"
+  }
+}

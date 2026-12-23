@@ -1,0 +1,13 @@
+# /etc/profile — YOHADOS OS System-Wide POSIX Shell Environment
+export PATH="/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin"
+export LANG="${LANG:-en_US.UTF-8}"
+export EDITOR="nano"
+export PAGER="less"
+umask 022
+
+if [ -d /etc/profile.d ]; then
+    for sh in /etc/profile.d/*.sh; do
+        [ -r "$sh" ] && . "$sh"
+    done
+    unset sh
+fi

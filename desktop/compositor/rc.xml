@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<!-- YOHADOS Desktop Compositor Configuration (labwc / wlroots foundation) -->
+<labwc_config>
+  <core>
+    <decoration>server</decoration>
+    <gap>6</gap>
+    <adaptiveSync>no</adaptiveSync>
+  </core>
+  <theme>
+    <name>YOHADOS-Dark</name>
+    <cornerRadius>8</cornerRadius>
+    <font name="Noto Sans Arabic" size="11" />
+  </theme>
+  <desktops number="4">
+    <names>
+      <name>Workspace 1</name>
+      <name>Workspace 2</name>
+      <name>Workspace 3</name>
+      <name>Workspace 4</name>
+    </names>
+  </desktops>
+  <keyboard>
+    <default />
+    <keybind key="W-Return">
+      <action name="Execute" command="/usr/bin/yohados-utilities --module terminal" />
+    </keybind>
+    <keybind key="W-e">
+      <action name="Execute" command="/usr/bin/yohados-utilities --module files" />
+    </keybind>
+    <keybind key="W-s">
+      <action name="Execute" command="/usr/bin/yohados-software-center" />
+    </keybind>
+    <keybind key="W-l">
+      <action name="Execute" command="/usr/bin/yohados-shell" />
+    </keybind>
+  </keyboard>
+</labwc_config>

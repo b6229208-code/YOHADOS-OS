@@ -1,0 +1,19 @@
+[Unit]
+Description=YOHADOS OS Default-Deny Inbound Firewall (nftables)
+Documentation=file:///usr/share/doc/yohados/SECURITY_POLICY.md
+DefaultDependencies=no
+Before=network-pre.target
+Wants=network-pre.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/sbin/nft -f /etc/nftables.conf
+ExecReload=/usr/sbin/nft -f /etc/nftables.conf
+ExecStop=/usr/sbin/nft flush ruleset
+ProtectSystem=full
+ProtectHome=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=sysinit.target

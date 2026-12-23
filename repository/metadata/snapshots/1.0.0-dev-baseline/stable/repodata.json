@@ -1,0 +1,218 @@
+{
+  "repo_name": "yohados-stable",
+  "channel": "stable",
+  "architecture": "x86_64",
+  "serial": 1,
+  "generated_at_epoch": 1797969167,
+  "expires_at_epoch": 1813521167,
+  "packages": [
+    {
+      "metadata": {
+        "name": "yohados-base",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "stable",
+        "category": "system-administration",
+        "summary": "YOHADOS OS Core Filesystem Hierarchy, OS Release & Systemd Preset Configuration",
+        "description": "Provides /etc/os-release, /etc/lsb-release, default systemd presets, sysctl hardening defaults, and YOHADOS base directories.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 229,
+        "dependencies": [],
+        "conflicts": [],
+        "provides": [
+          "base-system"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-base-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "339f012e626290e8bfe49ebeb156b83db482bd896f129722659f60239fff3269",
+      "archive_size": 1059,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    },
+    {
+      "metadata": {
+        "name": "yohados-desktop-shell",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "stable",
+        "category": "daily-use",
+        "summary": "YOHADOS Wayland Desktop Shell, Panel, Launcher, Quick Settings & Lock Screen (Qt 6 / QML)",
+        "description": "Original Qt 6 / QML Wayland desktop environment featuring panel/taskbar, searchable application launcher, workspaces, notifications, quick settings, lock screen, power menu, and English/Arabic RTL layout switching.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 184382,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "yohados-desktop"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-desktop-shell-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "82026177ef0753913745c0b683a639b833164cae44c5f51063b015f397bd07ef",
+      "archive_size": 69420,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    },
+    {
+      "metadata": {
+        "name": "yohados-dev-meta",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "stable",
+        "category": "development",
+        "summary": "YOHADOS Developer Toolchain Environment Profile (GCC, CMake, Ninja, Git, Python, Rust)",
+        "description": "Configures standard compiler flags, pkg-config paths, gdbinit safety settings, and BLFS 13.1-systemd development workflow helpers.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 551,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "yohados-sdk"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-dev-meta-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "c0348051379953d2557f0877cc52d5c88247b5c5f582528ee8dddfa154fa540c",
+      "archive_size": 962,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    },
+    {
+      "metadata": {
+        "name": "yohados-installer",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "stable",
+        "category": "system-administration",
+        "summary": "YOHADOS 18-Step Graphical & Unattended OS Installer (UEFI/GPT, Btrfs, ext4, LUKS2)",
+        "description": "Complete 18-step graphical Qt 6 / QML installer and storage backend supporting UEFI/GPT, Btrfs subvolumes, ext4, optional LUKS2 encryption, and explicit destructive-disk confirmation guards.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 195086,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "os-installer"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-installer-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "669f3f7a05ee553d02ced3fb198bed645fb0cb787dd816eb84be9ada6b12eb06",
+      "archive_size": 72869,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    },
+    {
+      "metadata": {
+        "name": "yohados-software-center",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "stable",
+        "category": "daily-use",
+        "summary": "YOHADOS Graphical Software Center for Signed YPM Repositories",
+        "description": "Browse, search, verify cryptographic signature status, install, update, and remove YOHADOS packages across enabled channels without synthetic ratings or telemetry.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 184546,
+        "dependencies": [
+          {
+            "name": "ypm",
+            "constraint": ">=1.0.0"
+          },
+          {
+            "name": "yohados-desktop-shell",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "software-center"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-software-center-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "6ceaee15f66d820feab79b9436812e41f7f5ac7843cc3d980f6b668c84bce403",
+      "archive_size": 68728,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    },
+    {
+      "metadata": {
+        "name": "yohados-system-utilities",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "stable",
+        "category": "system-administration",
+        "summary": "YOHADOS Suite of 13 System Utilities (Monitor, Settings, Terminal, Files, Network, Storage, Security, Logs)",
+        "description": "Integrated Qt 6 / QML and CLI system utilities querying real Linux kernel /proc, /sys, statvfs, systemd journal, nftables, and NetworkManager interfaces honestly.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 186387,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          },
+          {
+            "name": "ypm",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "yohados-monitor",
+          "yohados-settings",
+          "yohados-terminal",
+          "yohados-files",
+          "yohados-network",
+          "yohados-storage",
+          "yohados-updater",
+          "yohados-backup",
+          "yohados-security-center",
+          "yohados-logs"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "yohados-system-utilities-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "18bee359fb6ec9a2c55b77ce909c9ff9f89c9ae3ce87df95cb1cd2aa72fbd243",
+      "archive_size": 70638,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    },
+    {
+      "metadata": {
+        "name": "ypm",
+        "version": "1.0.0-1",
+        "architecture": "x86_64",
+        "channel": "stable",
+        "category": "system-administration",
+        "summary": "YOHADOS Package Manager (Rust CLI & Ed25519 Transactional Engine)",
+        "description": "Official YOHADOS package manager supporting Ed25519 repository and package signature verification, version-constrained dependency resolution, rollback snapshots, and offline installation.",
+        "license": "GPL-3.0-or-later",
+        "installed_size": 2806136,
+        "dependencies": [
+          {
+            "name": "yohados-base",
+            "constraint": ">=1.0.0"
+          }
+        ],
+        "conflicts": [],
+        "provides": [
+          "package-manager"
+        ],
+        "declarative_hooks": []
+      },
+      "filename": "ypm-1.0.0-1-x86_64.ypm",
+      "archive_sha256": "d200fa06b322d4c3e2f2cfbe72fafd0fbee7d302e999c9e6a323b77a4eccf326",
+      "archive_size": 1071647,
+      "signature_key_id": "ypm-ed25519-7e6e23faa7642a0b"
+    }
+  ]
+}

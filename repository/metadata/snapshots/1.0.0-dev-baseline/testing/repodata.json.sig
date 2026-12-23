@@ -1,0 +1,7 @@
+{
+  "algorithm": "ed25519-sha256",
+  "key_id": "ypm-ed25519-7e6e23faa7642a0b",
+  "payload_sha256": "0364675a9d687159abdb3171bd6ba3ee068c64e1a9a0c8463f144a3c500ab5f9",
+  "signature_hex": "2d38fbcfb69e3148649bac277fb158053ca1af013672113d32fb83ce3a59369809cc36ed99a3ab6853cc8b1cecb390693d225d0c81a73247935340b8449ff102",
+  "signed_at_epoch": 1797969167
+}

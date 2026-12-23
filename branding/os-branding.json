@@ -1,0 +1,19 @@
+{
+  "name": "YOHADOS OS",
+  "codename": "Aurora",
+  "version": "1.0.0",
+  "id": "yohados",
+  "palette": {
+    "background_primary": "#0b1120",
+    "background_surface": "#1e293b",
+    "accent_primary": "#2563eb",
+    "accent_highlight": "#38bdf8",
+    "high_contrast_bg": "#000000",
+    "high_contrast_fg": "#ffff00"
+  },
+  "typography": {
+    "latin_ui": "Noto Sans",
+    "arabic_ui": "Noto Sans Arabic",
+    "monospace": "JetBrains Mono / Noto Sans Mono"
+  }
+}

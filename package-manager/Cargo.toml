@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "core",
+    "signatures",
+    "resolver",
+    "repository",
+    "cli",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+authors = ["YOHADOS OS Engineering"]
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+ed25519-dalek = { version = "2.1", features = ["rand_core"] }
+rand = "0.8"
+tar = "0.4"
+flate2 = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+tempfile = "3.12"

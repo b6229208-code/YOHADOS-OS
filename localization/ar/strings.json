@@ -1,0 +1,34 @@
+{
+  "locale": "ar_SA.UTF-8",
+  "direction": "RTL",
+  "desktop": {
+    "launcher": "التطبيقات",
+    "search_placeholder": "ابحث في التطبيقات المثبتة...",
+    "workspaces": "مساحات العمل",
+    "quick_settings": "الإعدادات السريعة",
+    "notifications": "الإشعارات",
+    "lock": "قفل الشاشة",
+    "logout": "تسجيل الخروج",
+    "reboot": "إعادة التشغيل",
+    "poweroff": "إيقاف التشغيل",
+    "high_contrast": "تباين عالٍ",
+    "font_scale": "حجم النص",
+    "language_toggle": "English (LTR)"
+  },
+  "software_center": {
+    "title": "مركز برامج يوهادوس (YOHADOS)",
+    "sync": "مزامنة المستودعات الموقعة رقمياً",
+    "install": "تثبيت",
+    "remove": "إزالة",
+    "upgrade_all": "تحديث الكل",
+    "verified_sig": "تم التحقق من توقيع Ed25519",
+    "sec_warning": "تحذير: للاستخدام الإداري والدفاعي المصرح به فقط. يُمنع فحص الأنظمة الخارجية دون إذن صريح."
+  },
+  "installer": {
+    "title": "مثبّت نظام YOHADOS OS 1.0 الرسومي",
+    "confirm_warning": "عملية تهيئة كاملة: يرجى التحقق بدقة من القرص المستهدف قبل المتابعة.",
+    "next": "التالي",
+    "back": "السابق",
+    "install_now": "تأكيد وتثبيت نظام YOHADOS OS"
+  }
+}
